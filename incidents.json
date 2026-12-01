@@ -1,0 +1,5 @@
+[
+  {"id":"INC-101","service":"checkout","severity":"high","status":"investigating","summary":"Intermittent errors when placing orders."},
+  {"id":"INC-102","service":"billing","severity":"low","status":"resolved","summary":"Monthly invoice exports were delayed."},
+  {"id":"INC-103","service":"checkout","severity":"medium","status":"resolved","summary":"Duplicate cart update notifications."}
+]
